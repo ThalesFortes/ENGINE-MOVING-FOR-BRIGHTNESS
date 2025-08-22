@@ -29,11 +29,17 @@ Jumpers e protoboard
 # 🔌 Ligações (Pinout)
 
 Componente	GPIO Pico W
+
 SDA (I²C)	GPIO 0
+
 SCL (I²C)	GPIO 1
+
 Servo (PWM)	GPIO 2
+
 LED Azul	GPIO 12
+
 LED Verde	GPIO 11
+
 LED Vermelho	GPIO 13
 
 # ⚙️ Estrutura do Código
@@ -73,7 +79,7 @@ Servo:  90 deg
 
 Clone este repositório:
 
-git clone https://github.com/seuusuario/seuprojeto.git
+git clone https://github.com/ThalesFortes/ENGINE-MOVING-FOR-BRIGHTNESS.git
 
 
 Configure o SDK do Raspberry Pi Pico.
