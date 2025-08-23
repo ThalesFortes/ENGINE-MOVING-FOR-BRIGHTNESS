@@ -97,7 +97,3 @@ Controle de iluminação inteligente.
 Monitoramento de ambientes internos.
 
 Projetos educacionais de sistemas embarcados.
-
-# 📄 Licença
-
-Este projeto é distribuído sob a licença MIT. Sinta-se livre para utilizar e modificar.
